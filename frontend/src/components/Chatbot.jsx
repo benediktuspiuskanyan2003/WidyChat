@@ -122,7 +122,7 @@ export default function Chatbot() {
       <header className="w-full flex flex-col items-center pt-6 pb-3 text-[clamp(1.15rem,4vw,1.5rem)] font-light text-black-800 font-[Manrope] text-center leading-tight">
         <span className="flex justify-center items-center mb-2">
           <img
-            src="/sparkle.png"
+            src="/wd.jpg"
             alt="Logo"
             className="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 object-contain"
           />

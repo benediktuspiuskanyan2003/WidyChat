@@ -188,7 +188,7 @@ export default function AdminDashboard({ token, onLogout }) {
           {/* Ganti SVG dengan gambar */}
           <span className="mb-2 flex justify-center items-center">
             <img
-              src="/sparkle.png" // atau "/logo/wd.jpg" atau "/stars.png"
+              src="/wd.jpg" // atau "/logo/wd.jpg" atau "/stars.png"
               alt="Logo"
               className="w-12 h-12 sm:w-16 sm:h-16 md:w-20 md:h-20 object-contain"
             />
